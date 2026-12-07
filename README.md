@@ -40,13 +40,7 @@
 
 ## Инструкция по запуску проекта
 
-### Вариант 1. Запуск готового образа из GitHub Container Registry
-```bash
-docker pull ghcr.io/vadimbd222/data-tests-demo:latest
-docker run --rm ghcr.io/vadimbd222/data-tests-demo:latest
-```
-
-### Вариант 2. Локальная сборка и запуск из исходников
+### Локальная сборка и запуск из исходников
 ```bash
 git clone https://github.com/www.git
 cd www
